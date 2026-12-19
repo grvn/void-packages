@@ -1,6 +1,6 @@
 # Template file for 'dgop'
 pkgname=dgop
-version=2.2.0
+version=2.2.1
 revision=1
 archs="x86_64"
 build_style=gnu-makefile
@@ -10,7 +10,7 @@ maintainer="Rickard <@>"
 license="MIT"
 homepage="https://github.com/AvengeMedia/dgop"
 distfiles="https://github.com/AvengeMedia/dgop/archive/refs/tags/v${version}.tar.gz"
-checksum=ac74f1c50354db4c56593caace782b508c47b4e7c1544eb1c91e2c135f4306d1
+checksum=d21cf48a3e62925347d8d98932f9570f29622bd30703d7baedeb85a5a03bb695
 
 do_install() {
 	vbin bin/dgop
