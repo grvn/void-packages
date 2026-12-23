@@ -1,6 +1,6 @@
 # Template file for 'brave-browser'
 pkgname=brave-browser
-version=1.101.67
+version=1.101.68
 revision=1
 archs="x86_64"
 makedepends="unzip"
@@ -10,7 +10,7 @@ license="Mozilla Public License Version 2.0"
 homepage="https://www.brave.com/"
 changelog="https://raw.githubusercontent.com/brave/brave-browser/refs/heads/master/CHANGELOG_DESKTOP.md"
 distfiles="https://github.com/brave/brave-browser/releases/download/v${version}/${pkgname}-${version}-linux-amd64.zip"
-checksum=5d4eea4e935fae41d41845c6ec176ebd8faafdc34d40083943d32a3914558062
+checksum=16025d66821f88489aea93993f71c5d8136b779d2cce02b4dad3e63694fc9947
 conflicts="brave-origin>=0"
 
 do_extract() {
